@@ -1,0 +1,15 @@
+{
+  "id": "hirche-george-nuradha-wilde-2026-faithful-conditional-gap",
+  "revision": 2,
+  "problem_ids": ["hirche-george-nuradha-wilde-2026-faithful-conditional-gap"],
+  "topic": "Powers of trace distance and conditional quantum contraction",
+  "title": "Powers of trace distance separate complete and conditional contraction",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "We answer the faithful-divergence question of Hirche, George, Nuradha and Wilde (arXiv:2608.27171v1, Section 9, second bullet) by showing that powers of trace distance with exponent p>1 give complete coefficient lambda^p and conditional coefficient lambda for a noisy binary measurement of strength lambda. For every finite-dimensional channel, raising trace distance to such a power raises the complete coefficient to that power and leaves the conditional coefficient unchanged. Two additional classical reference flags give the conditional lower bound. At exponent two, the binary channel also has a sharp nonlinear bound for the conditional distance at every input value.",
+  "summary": "Powers p>=1 keep the conditional trace-distance contraction coefficient fixed for every finite-dimensional channel, while the complete coefficient is raised to the pth power. Mixtures with a replacement channel give exact coefficients and a sharp nonlinear squared-distance bound.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/34f87349e8da902d47b0dc3737cbcc10597b8831/D5/S3/Quantum/Divergence/FaithfulConditionalGap.lean#L469"
+}

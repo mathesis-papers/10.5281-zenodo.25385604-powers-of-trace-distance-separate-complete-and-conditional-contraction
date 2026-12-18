@@ -1,0 +1,14 @@
+{
+  "doi": "10.5281/zenodo.25385605",
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25385604-powers-of-trace-distance-separate-complete-and-conditional-contraction/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25385604-powers-of-trace-distance-separate-complete-and-conditional-contraction/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25385604-powers-of-trace-distance-separate-complete-and-conditional-contraction",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25385604-powers-of-trace-distance-separate-complete-and-conditional-contraction/",
+  "slides": [],
+  "version": 2,
+  "visualizations": [],
+  "work": "hirche-george-nuradha-wilde-2026-faithful-conditional-gap"
+}

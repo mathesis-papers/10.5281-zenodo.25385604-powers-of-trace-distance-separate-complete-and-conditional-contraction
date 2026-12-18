@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 65278,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "6ff686fcb1e81be76068a354f4679e1045441640a084116ba857e8c653aa7f69",
+      "sha256": "6ff686fcb1e81be76068a354f4679e1045441640a084116ba857e8c653aa7f69"
+    },
+    "source": {
+      "bytes": 7532,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "86e25b76acef9e8c415a09694a152c343f7209a7b64a5537c3f83e5bdaf6b433",
+      "sha256": "86e25b76acef9e8c415a09694a152c343f7209a7b64a5537c3f83e5bdaf6b433"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer the faithful-divergence question of Hirche, George, Nuradha and Wilde (arXiv:2608.27171v1, Section 9, second bullet) by showing that powers of trace distance with exponent p>1 give complete coefficient lambda^p and conditional coefficient lambda for a noisy binary measurement of strength lambda. For every finite-dimensional channel, raising trace distance to such a power raises the complete coefficient to that power and leaves the conditional coefficient unchanged. Two additional classical reference flags give the conditional lower bound. At exponent two, the binary channel also has a sharp nonlinear bound for the conditional distance at every input value.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": "10.5281/zenodo.25385604",
+    "current_version": 2,
+    "doi": "10.5281/zenodo.25385605",
+    "kind": "note",
+    "lean_source": {
+      "revision": "34f87349e8da902d47b0dc3737cbcc10597b8831",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/34f87349e8da902d47b0dc3737cbcc10597b8831/D5/S3/Quantum/Divergence/FaithfulConditionalGap.lean#L469"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 65278,
+      "sha256": "6ff686fcb1e81be76068a354f4679e1045441640a084116ba857e8c653aa7f69",
+      "url": "/api/v1/collected-papers/hirche-george-nuradha-wilde-2026-faithful-conditional-gap/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-17T19:47:13.643885861Z",
+    "record": "hirche-george-nuradha-wilde-2026-faithful-conditional-gap",
+    "repository_name": "10.5281-zenodo.25385604-powers-of-trace-distance-separate-complete-and-conditional-contraction",
+    "source": {
+      "bytes": 7532,
+      "sha256": "86e25b76acef9e8c415a09694a152c343f7209a7b64a5537c3f83e5bdaf6b433",
+      "url": "/api/v1/collected-papers/hirche-george-nuradha-wilde-2026-faithful-conditional-gap/files/source?version=2"
+    },
+    "title": "Powers of trace distance separate complete and conditional contraction",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-17T19:47:13.643885861Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "hirche-george-nuradha-wilde-2026-faithful-conditional-gap"
+  }
+}

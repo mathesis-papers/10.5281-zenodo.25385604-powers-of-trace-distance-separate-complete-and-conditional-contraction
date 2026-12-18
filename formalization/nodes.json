@@ -1,0 +1,133 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:hirche-george-nuradha-wilde-2026-faithful-conditional-gap:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "34f87349e8da902d47b0dc3737cbcc10597b8831",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/34f87349e8da902d47b0dc3737cbcc10597b8831/D5/S3/Quantum/Divergence/FaithfulConditionalGap.lean#L469"
+      },
+      "lineage": "collected:hirche-george-nuradha-wilde-2026-faithful-conditional-gap:s1",
+      "macros": {
+        "\\Tr": "\\operatorname{Tr}",
+        "\\cM": "\\mathcal{M}",
+        "\\cN": "\\mathcal{N}",
+        "\\id": "\\operatorname{id}",
+        "\\norm": "\\lVert#1\\rVert_1"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hirche-george-nuradha-wilde-2026-faithful-conditional-gap",
+      "scope": "in_scope",
+      "statement": "For every channel $\\cM$ and every $p>0$,\n\\[\\eta^c_{D_p}(\\cM)=\\bigl(\\eta^c_T(\\cM)\\bigr)^p.\\]\nIf $k=\\eta^\\Delta_T(\\cM)$, then for $p\\geq1$,\n$\\eta^\\Delta_{D_p}(\\cM)=k$. If $p>1$ and $0<k<1$, every admissible\nconditional ratio is strictly below $k$. For $0<p<1$,\n\\[k\\leq\\eta^\\Delta_{D_p}(\\cM)\\leq k^p.\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Powers of trace distance separate complete and conditional contraction",
+      "toolchain": null,
+      "version": 2,
+      "work": "hirche-george-nuradha-wilde-2026-faithful-conditional-gap"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:hirche-george-nuradha-wilde-2026-faithful-conditional-gap:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "34f87349e8da902d47b0dc3737cbcc10597b8831",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/34f87349e8da902d47b0dc3737cbcc10597b8831/D5/S3/Quantum/Divergence/FaithfulConditionalGap.lean#L469"
+      },
+      "lineage": "collected:hirche-george-nuradha-wilde-2026-faithful-conditional-gap:s2",
+      "macros": {
+        "\\Tr": "\\operatorname{Tr}",
+        "\\cM": "\\mathcal{M}",
+        "\\cN": "\\mathcal{N}",
+        "\\id": "\\operatorname{id}",
+        "\\norm": "\\lVert#1\\rVert_1"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hirche-george-nuradha-wilde-2026-faithful-conditional-gap",
+      "scope": "in_scope",
+      "statement": "For every $p>0$ the complete coefficient of $\\cN_\\lambda$ for $D_p$ is\n$\\lambda^p$. Its conditional coefficient is $\\lambda$ for $p\\geq1$\nand $\\lambda^p$ for $0<p<1$. For $p>1$ and $0<\\lambda<1$ the\nconditional supremum is unattained.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Powers of trace distance separate complete and conditional contraction",
+      "toolchain": null,
+      "version": 2,
+      "work": "hirche-george-nuradha-wilde-2026-faithful-conditional-gap"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:hirche-george-nuradha-wilde-2026-faithful-conditional-gap:2:s3",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "34f87349e8da902d47b0dc3737cbcc10597b8831",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/34f87349e8da902d47b0dc3737cbcc10597b8831/D5/S3/Quantum/Divergence/FaithfulConditionalGap.lean#L469"
+      },
+      "lineage": "collected:hirche-george-nuradha-wilde-2026-faithful-conditional-gap:s3",
+      "macros": {
+        "\\Tr": "\\operatorname{Tr}",
+        "\\cM": "\\mathcal{M}",
+        "\\cN": "\\mathcal{N}",
+        "\\id": "\\operatorname{id}",
+        "\\norm": "\\lVert#1\\rVert_1"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hirche-george-nuradha-wilde-2026-faithful-conditional-gap",
+      "scope": "in_scope",
+      "statement": "In the setting of Corollary~\\ref{cor:channel}, for each $x\\in[0,1]$, the\nlargest $b^2-m^2$ at fixed $a^2-m^2=x$ is\n\\begin{equation}\n \\bigl[\\lambda+(1-\\lambda)\\sqrt{1-x}\\bigr]^2-(1-x).\n\\end{equation}\nIt is attained using a three-dimensional classical reference.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Powers of trace distance separate complete and conditional contraction",
+      "toolchain": null,
+      "version": 2,
+      "work": "hirche-george-nuradha-wilde-2026-faithful-conditional-gap"
+    }
+  ]
+}

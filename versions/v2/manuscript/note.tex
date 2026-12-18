@@ -1,0 +1,247 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Powers of trace distance separate complete and conditional contraction},pdfauthor={Haobo Ma, Wenlin Zhang},pdfsubject={Quantum contraction coefficients, CC BY 4.0}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\id}{\operatorname{id}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cM}{\mathcal{M}}
+\newcommand{\norm}[1]{\lVert#1\rVert_1}
+\title{Powers of trace distance separate\\complete and conditional contraction\\
+\large A faithful-divergence example for Hirche, George, Nuradha and Wilde}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{17 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer the faithful-divergence question of Hirche, George, Nuradha and
+Wilde (Section~9, second bullet of \href{https://arxiv.org/abs/2608.27171v1}{arXiv:2608.27171v1}) by showing that powers
+of trace distance with exponent $p>1$ give complete coefficient $\lambda^p$
+and conditional coefficient $\lambda$ for a noisy binary measurement of
+strength $\lambda$. For every finite-dimensional channel, raising trace
+distance to such a power raises the complete coefficient to that power
+and leaves the conditional coefficient unchanged. Two additional
+classical reference flags give the conditional lower bound. At exponent
+two, the binary channel also has a sharp nonlinear bound for the
+conditional distance at every input value.
+\end{abstract}
+
+\section{Contraction under powers of trace distance}
+
+Hirche, George, Nuradha and Wilde~\cite[Sections~5.1 and~9]{HGNW}
+use a nonfaithful hockey-stick divergence to separate complete and
+conditional contraction and ask for a faithful example. Their Doeblin
+bound~\cite[Proposition~2]{HGNW} controls conditional trace-distance
+contraction for channels with a replacement component. We first describe
+how taking a power affects the two coefficients for any channel, then
+compute both coefficients for a family with such a component.
+
+All systems are nonzero finite-dimensional Hilbert spaces. For density
+operators $\rho,\sigma$ put
+\[
+ T(\rho,\sigma)=\tfrac12\norm{\rho-\sigma},\qquad
+ D_p(\rho\Vert\sigma)=T(\rho,\sigma)^p\quad(p>0),\qquad
+ \norm{X}=\Tr\sqrt{X^*X}.
+\]
+Each $D_p$ is nonnegative and vanishes exactly when $\rho=\sigma$, so it is faithful.
+It satisfies data processing under every quantum channel, including
+channels between different dimensions. Indeed, for Hermitian
+$X=X_+-X_-$ in its positive and negative parts, a positive trace-preserving
+map $\Phi$ satisfies $\norm{\Phi(X)}\leq\Tr\Phi(X_+)+\Tr\Phi(X_-)=\norm{X}$
+\cite[Corollary~3.40]{Watrous}.
+
+For a channel $\cM:A\to B$ and a pair on $R\otimes A$, write
+$\rho'=(\id_R\otimes\cM)(\rho)$ and likewise $\sigma'$, where $\id_R$ is
+the identity channel. Set
+\[
+ a=T(\rho,\sigma),\qquad m=T(\rho_R,\sigma_R),\qquad b=T(\rho',\sigma').
+\]
+The reference marginals are unchanged, so data processing gives
+$0\leq m\leq b\leq a\leq1$. In the conventions of
+\cite[Definition~2 and Remark~2]{HGNW}, the complete coefficient
+$\eta^c_{D_p}(\cM)$ is the supremum of $(b/a)^p$ over pairs with $m=0<a$.
+The conditional coefficient $\eta^\Delta_{D_p}(\cM)$ is the supremum of
+$(b^p-m^p)/(a^p-m^p)$ over pairs with $a>m$. Both suprema range over
+all finite references $R$, and the empty-set value is zero. Subscript $T$
+denotes $p=1$.
+
+\begin{samepage}
+\begin{theorem}\label{thm:powers}
+For every channel $\cM$ and every $p>0$,
+\[\eta^c_{D_p}(\cM)=\bigl(\eta^c_T(\cM)\bigr)^p.\]
+If $k=\eta^\Delta_T(\cM)$, then for $p\geq1$,
+$\eta^\Delta_{D_p}(\cM)=k$. If $p>1$ and $0<k<1$, every admissible
+conditional ratio is strictly below $k$. For $0<p<1$,
+\[k\leq\eta^\Delta_{D_p}(\cM)\leq k^p.\]
+\end{theorem}
+\end{samepage}
+
+\begin{proof}
+Taking the $p$th power commutes with the complete supremum because
+$x\mapsto x^p$ is continuous and increasing on $[0,1]$.
+For the conditional upper bound set $u=(b-m)/(a-m)$. We have $0\leq u\leq k$
+and $b=(1-u)m+ua$. If $p\geq1$, convexity gives
+\[
+ \frac{b^p-m^p}{a^p-m^p}\leq u\leq k.
+\]
+For $p>1$ this is strict at the upper endpoint $k\in(0,1)$.
+If $u<k$ the second inequality suffices, and if $u=k$ the first is strict.
+For $0<p<1$ and $u>0$ put $d=a-m>0$. Substitution in the integral gives
+\[
+ b^p-m^p=up\int_0^d(m+us)^{p-1}\,ds
+ \leq u^p p\int_0^d(m+s)^{p-1}\,ds=u^p(a^p-m^p).
+\]
+Here $m+us\geq u(m+s)$ and $p-1<0$. The integrals converge also when
+$m=0$, and when $u=0$ the desired bound is immediate.
+
+For the conditional lower bound start with any pair with $a>m$ and replace
+$R$ by $\mathbb C\oplus\mathbb C\oplus R$. For $0<t<1$ and a fixed
+density operator $\tau$ on $A$, take the pair
+\begin{equation}\label{eq:padding}
+ (1-t)\tau\oplus 0\oplus t\rho,
+ \qquad 0\oplus(1-t)\tau\oplus t\sigma.
+\end{equation}
+The trace norm adds over these orthogonal blocks. The new distances are
+$a_t=1-t+ta$, $m_t=1-t+tm$ and $b_t=1-t+tb$, since $\cM(\tau)$ also has
+trace one. In particular $a_t>m_t$. Differentiability of $x^p$ at $1$
+gives
+\[
+ \lim_{t\downarrow0}\frac{b_t^p-m_t^p}{a_t^p-m_t^p}
+ =\frac{p(b-m)}{p(a-m)}=u.
+\]
+Now take the supremum over the starting pairs. If there are none, the
+conditional domains are empty for all $p>0$ and the stated bounds hold.
+\end{proof}
+
+\section{Channels with a replacement component}
+
+Let $\cM:A\to B$ send two input states to states with orthogonal supports.
+Given a state $\omega$ on $B$ and $0\leq\lambda\leq1$, define
+\[\cN_\lambda=\lambda\cM+(1-\lambda)\mathcal R_\omega,
+  \qquad \mathcal R_\omega(X)=(\Tr X)\omega.\]
+On an amplified input difference $X$, the replacement term is
+$(\Tr_A X)\otimes\omega$, whose trace norm is $\norm{\Tr_A X}$. This follows
+by diagonalizing the two Hermitian factors and using the unit trace of
+$\omega$. With $b$ now denoting the distance after $\cN_\lambda$, the
+triangle inequality and data processing for $\cM$ give
+\begin{equation}\label{eq:affine}
+ b\leq (1-\lambda)m+\lambda a.
+\end{equation}
+For $T$, \eqref{eq:affine} is the replacement-channel bound of
+\cite[Proposition~2]{HGNW} for the given decomposition, in pointwise form.
+
+\begin{corollary}\label{cor:channel}
+For every $p>0$ the complete coefficient of $\cN_\lambda$ for $D_p$ is
+$\lambda^p$. Its conditional coefficient is $\lambda$ for $p\geq1$
+and $\lambda^p$ for $0<p<1$. For $p>1$ and $0<\lambda<1$ the
+conditional supremum is unattained.
+\end{corollary}
+
+\begin{proof}
+For $T$, \eqref{eq:affine} bounds both coefficients by $\lambda$.
+The distinguished input states have trace distance one by data processing
+and the orthogonality of their outputs. With a trivial reference the
+replacement term cancels, leaving output distance $\lambda$. Thus both
+coefficients for $T$ equal $\lambda$. Apply Theorem~\ref{thm:powers}. For
+$0<p<1$, the same equal-marginal pair attains the upper bound $\lambda^p$.
+\end{proof}
+
+For the binary measurement example take $A=B=\mathbb C^2$,
+$\cM(X)=\sum_{i=0}^1 |i\rangle\langle i|X|i\rangle\langle i|$ and
+$\omega=I_2/2$. The output equals the basis measurement result flipped
+with probability $(1-\lambda)/2$. The complete trace-distance value for
+this measurement channel also follows from Eriksson's binary
+classical--quantum formula~\cite[Section~6.4]{Eriksson}. The strict gap
+$\lambda^p<\lambda$ holds for $p>1$ and $0<\lambda<1$.
+For Umegaki relative entropy, Xie~\cite[abstract]{Xie} gives equality of
+the complete and conditional coefficients. The equality with
+Definition~2 and Remark~2 of~\cite{HGNW} is also the conclusion of the
+Lean declaration \href{https://github.com/the-omega-institute/trureturing/blob/da128926eb4180121c6fce9000d6b5f5e17d42c1/D5/S3/Quantum/Divergence/UmegakiChannelSupportedExtension.lean\#L586}{\texttt{conditionalCoefficient\_eq\_completeCoefficient}}.
+
+\section{Sharp nonlinear bound for the squared distance}
+
+The fourth bullet of \cite[Section~9]{HGNW} raises nonlinear inequalities
+with a reference, following the hockey-stick inequalities of Nuradha,
+George and Hirche~\cite{NGH}. We give an exact bound for the conditional
+squared distance in the family of Corollary~\ref{cor:channel}.
+
+\begin{proposition}\label{prop:profile}
+In the setting of Corollary~\ref{cor:channel}, for each $x\in[0,1]$, the
+largest $b^2-m^2$ at fixed $a^2-m^2=x$ is
+\begin{equation}\label{eq:profile}
+ \bigl[\lambda+(1-\lambda)\sqrt{1-x}\bigr]^2-(1-x).
+\end{equation}
+It is attained using a three-dimensional classical reference.
+\end{proposition}
+
+\begin{proof}
+At $x=0$, $a=b=m$ by data processing and both sides vanish. For $x>0$,
+squaring \eqref{eq:affine} and substituting $a^2-m^2=x$ give
+\[
+ b^2-m^2\leq \lambda^2 x+2\lambda(1-\lambda)x\frac{m}{a+m}.
+\]
+Since $a\leq1$, $m/a=\sqrt{1-x/a^2}\leq\sqrt{1-x}$. The function
+$z/(1+z)$ increases for $z\geq0$, so the bound is largest at $a=1$ and
+$m=\sqrt{1-x}$. This gives \eqref{eq:profile}.
+
+For equality take the two distinguished input states, with trivial
+reference, and apply \eqref{eq:padding} with $t=1-\sqrt{1-x}$,
+allowing the endpoints $t=0,1$. The resulting states have distances
+$a=1$, $m=1-t$, and $b=1-t+t\lambda$. Thus they attain the claimed
+value for every $x$. In the binary example all three reference blocks
+can be diagonal in the measurement basis.
+\end{proof}
+
+\begin{samepage}
+For $\lambda=1/2$ this construction at $m=1/2$ has $b=3/4$ and
+conditional ratio $5/12$. The pinned Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/34f87349e8da902d47b0dc3737cbcc10597b8831/D5/S3/Quantum/Divergence/FaithfulConditionalGap.lean\#L469}{\texttt{FaithfulConditionalGap.result}}
+proves the existential bounds
+$\eta^c\leq1/4<5/12\leq\eta^\Delta$ for a faithful divergence and a qubit
+channel.
+
+\begin{thebibliography}{9}
+\bibitem{HGNW}
+C. Hirche, I. George, T. Nuradha, and M. M. Wilde,
+\emph{Conditional contraction coefficients and their applications to
+quantum networks}, 2026. \href{https://arxiv.org/abs/2608.27171v1}{arXiv:2608.27171v1}.
+
+\bibitem{Watrous}
+J. Watrous, \emph{The Theory of Quantum Information}, Cambridge
+University Press, 2018. \href{https://doi.org/10.1017/9781316848142}{doi:10.1017/9781316848142}.
+
+\bibitem{Eriksson}
+L. Eriksson, \emph{Common support and complete contraction with quantum
+side information}, v3, 28 October 2026. \href{https://doi.org/10.5281/zenodo.24655200}{doi:10.5281/zenodo.24655200}.
+
+\bibitem{Xie}
+Y. Xie, \emph{Exact Information Contraction and Nonvanishing Divergence
+for Finite Quantum Channels}, 9 November 2026.
+\href{https://doi.org/10.5281/zenodo.24068417}{doi:10.5281/zenodo.24068417}.
+
+\bibitem{NGH}
+T. Nuradha, I. George, and C. Hirche, \emph{Non-Linear Strong
+Data-Processing for Quantum Hockey-Stick Divergences}, 2025.
+\href{https://arxiv.org/abs/2512.16778}{arXiv:2512.16778}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{samepage}
+\end{document}

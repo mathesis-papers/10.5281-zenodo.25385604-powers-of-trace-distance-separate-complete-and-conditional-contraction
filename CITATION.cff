@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Powers of trace distance separate complete and conditional contraction"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-17"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/hirche-george-nuradha-wilde-2026-faithful-conditional-gap?version=2"
+doi: "10.5281/zenodo.25385605"
+license: "CC-BY-4.0"
